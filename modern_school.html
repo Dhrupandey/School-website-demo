@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Seemax International School - Vision Upto Max Limit. Premier educational institution in Gr. Noida offering Science, Commerce, and Arts streams with world-class facilities and experienced faculty.">
+    <meta name="keywords" content="school in Noida, international school, secondary education, higher education, science stream, commerce stream, arts stream, board certified, Gr. Noida school">
+    <meta name="author" content="Seemax International School">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Seemax International School - Gr. Noida">
+    <meta property="og:description" content="Excellence in Education with Vision Upto Max Limit">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.seemaxschool.edu">
+    <title>Seemax International School - Excellence in Education | Gr. Noida</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Global Variables */
+        :root {
+            --primary: #1a5d3e;
+            --secondary: #f39c12;
+            --dark: #1a1a1a;
+            --light: #f5f7fa;
+            --accent: #e8f4f0;
+        }
+
+        body {
+            background: #fff;
+            overflow-x: hidden;
+        }
+
+        /* ========== TOP BAR ========== */
+        .top-bar {
+            background: linear-gradient(135deg, var(--secondary) 0%, #e67e22 100%);
+            color: white;
+            padding: 12px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.9rem;
+            animation: slideDown 0.6s ease-out;
+        }
+
+        .top-bar-left {
+            display: flex;
+            gap: 30px;
+        }
+
+        .top-bar-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .top-bar-item:hover {
+            transform: translateX(5px);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-links a {
+            width: 32px;
+            height: 32px;
+            background: rgba(255,255,255,0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: white;
+            color: var(--secondary);
+            transform: scale(1.1);
+        }
+
+        /* ========== HEADER/NAVBAR ========== */
+        header {
+            background: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            animation: slideDown 0.8s ease-out;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        .logo svg {
+            flex-shrink: 0;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        nav a:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--secondary);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        nav a:hover:after {
+            width: 100%;
+        }
+
+        .apply-btn {
+            background: linear-gradient(135deg, var(--secondary) 0%, #e67e22 100%);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 30px;
+            border: none;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(243, 156, 18, 0.3);
+        }
+
+        .apply-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(243, 156, 18, 0.5);
+        }
+
+        /* ========== HERO SECTION ========== */
+        .hero {
+            position: relative;
+            height: 85vh;
+            background: linear-gradient(135deg, rgba(26,93,62,0.65) 0%, rgba(26,93,62,0.75) 100%), url('https://images.unsplash.com/photo-1427504494785-cddc0c49ce01?w=1600&h=900&fit=crop');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        /* Animated background bubbles */
+        .bubble {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+            border: 2px solid rgba(255,255,255,0.3);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .bubble:nth-child(1) {
+            width: 80px;
+            height: 80px;
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .bubble:nth-child(2) {
+            width: 120px;
+            height: 120px;
+            top: 60%;
+            right: 10%;
+            animation-delay: 2s;
+        }
+
+        .bubble:nth-child(3) {
+            width: 60px;
+            height: 60px;
+            bottom: 20%;
+            left: 50%;
+            animation-delay: 4s;
+        }
+
+        .bubble:nth-child(4) {
+            width: 100px;
+            height: 100px;
+            top: 30%;
+            right: 20%;
+            animation-delay: 1s;
+        }
+
+        .hero-content {
+            text-align: center;
+            color: white;
+            z-index: 2;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero-label {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            animation: slideInDown 0.8s ease-out;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        .hero h1 span {
+            color: var(--secondary);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 700px;
+            line-height: 1.6;
+            animation: fadeInUp 1.4s ease-out;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            animation: fadeInUp 1.6s ease-out;
+        }
+
+        .btn-primary {
+            background: var(--secondary);
+            color: white;
+            padding: 14px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 2px solid var(--secondary);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(243, 156, 18, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            padding: 14px 35px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 2px solid white;
+            cursor: pointer;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary);
+            transform: translateY(-4px);
+        }
+
+        .slider-nav {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 20px;
+            z-index: 10;
+        }
+
+        .slider-btn {
+            width: 50px;
+            height: 50px;
+            background: rgba(255,255,255,0.2);
+            border: 2px solid white;
+            border-radius: 50%;
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .slider-btn:hover {
+            background: white;
+            color: var(--primary);
+            transform: scale(1.1);
+        }
+
+        /* ========== GALLERY SECTION ========== */
+        .gallery {
+            padding: 80px 50px;
+            background: white;
+        }
+
+        .gallery .section-label {
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        .gallery .section-title {
+            animation: fadeInDown 0.9s ease-out;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            height: 250px;
+            animation: slideUp 0.8s ease-out both;
+        }
+
+        .gallery-item:nth-child(1) { animation-delay: 0.1s; }
+        .gallery-item:nth-child(2) { animation-delay: 0.2s; }
+        .gallery-item:nth-child(3) { animation-delay: 0.3s; }
+        .gallery-item:nth-child(4) { animation-delay: 0.4s; }
+        .gallery-item:nth-child(5) { animation-delay: 0.5s; }
+        .gallery-item:nth-child(6) { animation-delay: 0.6s; }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(26, 93, 62, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 700;
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        /* ========== FEATURES SECTION ========== */
+        .features {
+            padding: 60px 50px;
+            background: var(--light);
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            animation: fadeIn 1s ease-out;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            animation: slideUp 0.8s ease-out both;
+        }
+
+        .feature-card:nth-child(1) { animation-delay: 0.1s; }
+        .feature-card:nth-child(2) { animation-delay: 0.2s; }
+        .feature-card:nth-child(3) { animation-delay: 0.3s; }
+        .feature-card:nth-child(4) { animation-delay: 0.4s; }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--secondary) 0%, #e67e22 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 20px;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover .feature-icon {
+            transform: translateY(-10px) scale(1.1);
+        }
+
+        .feature-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+            color: var(--primary);
+        }
+
+        .feature-card p {
+            font-size: 0.95rem;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 10px 30px rgba(243, 156, 18, 0.15);
+        }
+
+        /* ========== PROGRAMS SECTION ========== */
+        .programs {
+            padding: 80px 50px;
+            background: white;
+        }
+
+        .section-label {
+            text-align: center;
+            color: var(--secondary);
+            font-size: 0.95rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+            animation: fadeInDown 0.9s ease-out;
+        }
+
+        .section-title span {
+            color: var(--secondary);
+        }
+
+        .section-desc {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 50px;
+            color: #666;
+            font-size: 1rem;
+            line-height: 1.7;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .program-card {
+            background: linear-gradient(135deg, var(--primary) 0%, #2a7a55 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            overflow: hidden;
+            position: relative;
+            animation: slideUp 0.8s ease-out both;
+        }
+
+        .program-card:nth-child(1) { animation-delay: 0.2s; }
+        .program-card:nth-child(2) { animation-delay: 0.4s; }
+        .program-card:nth-child(3) { animation-delay: 0.6s; }
+
+        .program-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(243, 156, 18, 0) 0%, rgba(243, 156, 18, 0.3) 100%);
+            transform: translateX(-100%);
+            transition: transform 0.3s ease;
+            z-index: 0;
+        }
+
+        .program-card:hover:before {
+            transform: translateX(0);
+        }
+
+        .program-card > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        .program-number {
+            font-size: 3rem;
+            font-weight: 700;
+            opacity: 0.2;
+            margin-bottom: 20px;
+        }
+
+        .program-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .program-card p {
+            margin-bottom: 25px;
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        .program-card ul {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .program-card li {
+            padding: 8px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.9rem;
+        }
+
+        .program-card li:before {
+            content: '✓';
+            color: var(--secondary);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .program-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 15px 40px rgba(26, 93, 62, 0.2);
+        }
+
+        /* ========== ABOUT SECTION ========== */
+        .about {
+            padding: 80px 50px;
+            background: var(--light);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-images {
+            position: relative;
+            animation: slideInLeft 1s ease-out;
+        }
+
+        .about-img-large {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .about-img-small {
+            width: 200px;
+            border-radius: 15px;
+            position: absolute;
+            bottom: -30px;
+            right: -30px;
+            border: 8px solid white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .about-content {
+            animation: slideInRight 1s ease-out;
+        }
+
+        .about-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--dark);
+        }
+
+        .about-content h2 span {
+            color: var(--secondary);
+        }
+
+        .about-content p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            font-size: 1rem;
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .stat-box {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--secondary) 0%, #e67e22 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .stat-content h4 {
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+
+        .stat-content p {
+            font-size: 0.9rem;
+            color: #999;
+            margin: 0;
+        }
+
+        /* ========== TESTIMONIALS ========== */
+        .testimonials {
+            padding: 80px 50px;
+            background: linear-gradient(135deg, rgba(26,93,62,0.05) 0%, rgba(243,156,18,0.05) 100%);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--secondary);
+            animation: slideUp 0.8s ease-out both;
+        }
+
+        .testimonial-card:nth-child(1) { animation-delay: 0.2s; }
+        .testimonial-card:nth-child(2) { animation-delay: 0.4s; }
+        .testimonial-card:nth-child(3) { animation-delay: 0.6s; }
+        .testimonial-card:nth-child(4) { animation-delay: 0.8s; }
+
+        .testimonial-rating {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .stars {
+            font-size: 1.1rem;
+            color: var(--secondary);
+            letter-spacing: 2px;
+        }
+
+        .rating-number {
+            background: var(--secondary);
+            color: white;
+            padding: 6px 12px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--secondary) 0%, #e67e22 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.1rem;
+            flex-shrink: 0;
+            border: 3px solid white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .author-info h4 {
+            color: var(--primary);
+            margin-bottom: 3px;
+            font-size: 0.95rem;
+        }
+
+        .author-info p {
+            font-size: 0.85rem;
+            color: var(--secondary);
+            margin: 0;
+            font-weight: 600;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 12px 30px rgba(26, 93, 62, 0.2);
+        }
+
+        /* ========== CTA SECTION ========== */
+        .cta {
+            padding: 60px 50px;
+            background: linear-gradient(135deg, var(--primary) 0%, #2a7a55 100%);
+            color: white;
+            text-align: center;
+            border-radius: 20px;
+            margin: 50px;
+            animation: scaleIn 1s ease-out;
+        }
+
+        .cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ========== TEACHERS SECTION ========== */
+        .teachers {
+            padding: 80px 50px;
+            background: white;
+        }
+
+        .teachers .section-label {
+            animation: fadeInDown 0.8s ease-out;
+        }
+
+        .teachers .section-title {
+            animation: fadeInDown 0.9s ease-out;
+        }
+
+        .teachers-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .teacher-card {
+            text-align: center;
+            animation: slideUp 0.8s ease-out both;
+            transition: all 0.3s ease;
+        }
+
+        .teacher-card:nth-child(1) { animation-delay: 0.1s; }
+        .teacher-card:nth-child(2) { animation-delay: 0.2s; }
+        .teacher-card:nth-child(3) { animation-delay: 0.3s; }
+        .teacher-card:nth-child(4) { animation-delay: 0.4s; }
+
+        .teacher-image {
+            position: relative;
+            margin-bottom: 20px;
+            overflow: hidden;
+            border-radius: 20px;
+            height: 280px;
+        }
+
+        .teacher-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .teacher-card:hover .teacher-image img {
+            transform: scale(1.05);
+        }
+
+        .teacher-social {
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            opacity: 0;
+            transition: all 0.3s ease;
+            padding: 15px;
+        }
+
+        .teacher-card:hover .teacher-social {
+            opacity: 1;
+            right: 15px;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            transform: scale(0.8);
+        }
+
+        .teacher-card:hover .social-icon {
+            transform: scale(1);
+        }
+
+        .social-icon:hover {
+            transform: scale(1.15) !important;
+        }
+
+        .teacher-info h3 {
+            font-size: 1.2rem;
+            color: var(--dark);
+            margin-bottom: 5px;
+            font-weight: 700;
+        }
+
+        .teacher-info p {
+            font-size: 0.85rem;
+            color: var(--primary);
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+
+        .teacher-card:hover {
+            transform: translateY(-10px);
+        }
+
+        /* ========== CTA SECTION ========== */
+        footer {
+            background: linear-gradient(135deg, #0f3d4d 0%, #1a5d6e 100%);
+            color: white;
+            padding: 60px 50px 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h4 {
+            color: var(--secondary);
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 12px;
+        }
+
+        .footer-section p {
+            color: #ddd;
+            line-height: 1.8;
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section li {
+            margin-bottom: 12px;
+        }
+
+        .footer-section a {
+            color: #ddd;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--secondary);
+            padding-left: 5px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(243, 156, 18, 0.3);
+            padding-top: 25px;
+            text-align: center;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        .footer-bottom a {
+            color: #aaa;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-bottom a:hover {
+            color: var(--secondary);
+        }
+
+        /* ========== ANIMATIONS ========== */
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 768px) {
+            .top-bar {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px 20px;
+            }
+
+            header {
+                flex-direction: column;
+                padding: 15px 20px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .features {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .programs-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about {
+                grid-template-columns: 1fr;
+            }
+
+            .teachers-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <div class="top-bar-item">
+                📍 123 Education Avenue, City
+            </div>
+            <div class="top-bar-item">
+                ✉️ info@eliteacademy.edu
+            </div>
+            <div class="top-bar-item">
+                📞 +1 (555) 123-4567
+            </div>
+        </div>
+        <div class="social-links">
+            <a href="#">f</a>
+            <a href="#">🐦</a>
+            <a href="#">📷</a>
+            <a href="#">in</a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <img src="logo.jpeg" alt="Seemax International School Logo" style="width: 125px; height: 125px; object-fit: contain;">
+            <div>
+                <div style="font-size: 1.3rem; font-weight: 800; line-height: 1.2;">Seemax<span style="color: var(--secondary);">International</span></div>
+                <div style="font-size: 0.85rem; color: #666; font-weight: 600;">vision upto max™ limit</div>
+            </div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="C:\Users\dpand\Desktop\projects_folder\sc_web_1\programs.html">Programs</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#teachers">Teachers</a></li>
+                <li><a href="C:\Users\dpand\Desktop\projects_folder\sc_web_1\about.html">About</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="C:\Users\dpand\Desktop\projects_folder\sc_web_1\contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="apply-btn" onclick="window.location.href='admissions.html'">✨ APPLY NOW</button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+
+        <div class="hero-content">
+            <div class="hero-label">🎓 WELCOME TO SEEMAX INTERNATIONAL SCHOOL</div>
+            <h1>Start Your <span>Beautiful And Bright</span> Future at Gr. Noida</h1>
+            <p>Discover the power of quality education at Seemax International School with world-class faculty, modern facilities, and an environment designed to nurture excellence in every student. Vision Upto Max Limit.</p>
+            <div class="hero-buttons">
+                <a href="#programs" class="btn-primary">➜ Learn More</a>
+                <button class="btn-secondary">Explore Campus</button>
+            </div>
+        </div>
+
+        <div class="slider-nav">
+            <button class="slider-btn">←</button>
+            <button class="slider-btn">→</button>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="feature-card">
+            <div class="feature-icon">💰</div>
+            <h3>Scholarship Facility</h3>
+            <p>Merit-based and need-based scholarships for deserving students.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">👨‍🏫</div>
+            <h3>Skilled Lecturers</h3>
+            <p>Experienced faculty committed to student success and growth.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">📚</div>
+            <h3>Book Library</h3>
+            <p>Extensive digital and physical library resources available.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">💳</div>
+            <h3>Affordable Price</h3>
+            <p>Flexible payment plans and transparent fee structure.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="section-label">📷 SCHOOL GALLERY</div>
+        <h2 class="section-title">Explore <span>Our Campus</span> Life</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1427504494785-cddc0c49ce01?w=400&h=300&fit=crop" alt="School Campus - Seemax International School">
+                <div class="gallery-overlay">Campus</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=400&h=300&fit=crop" alt="Students Learning - Classroom">
+                <div class="gallery-overlay">Classroom</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=300&fit=crop" alt="Library Resources - Seemax School">
+                <div class="gallery-overlay">Library</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400&h=300&fit=crop" alt="Sports Facilities - School Games">
+                <div class="gallery-overlay">Sports</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1516937941344-00b4b0ba8c00?w=400&h=300&fit=crop" alt="Laboratory - Science Lab">
+                <div class="gallery-overlay">Lab</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1497633762026-a9fbd3bcbc2f?w=400&h=300&fit=crop" alt="Student Activities - Events">
+                <div class="gallery-overlay">Events</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="programs" id="programs">
+        <div class="section-label">🎯 OUR PROGRAMS</div>
+        <h2 class="section-title">Our <span>Excellent Programs</span> & Courses</h2>
+        <p class="section-desc">We offer comprehensive academic programs designed to develop critical thinking, creativity, and leadership skills in our students.</p>
+
+        <div class="programs-grid">
+            <div class="program-card">
+                <div class="program-number">01</div>
+                <h3>Science Stream</h3>
+                <p>Advanced study in Physics, Chemistry, and Biology with hands-on laboratory experience.</p>
+                <ul>
+                    <li>Board-certified curriculum</li>
+                    <li>Research projects</li>
+                    <li>College prep coaching</li>
+                </ul>
+            </div>
+            <div class="program-card">
+                <div class="program-number">02</div>
+                <h3>Commerce Stream</h3>
+                <p>Comprehensive business education focusing on economics, accounting, and management.</p>
+                <ul>
+                    <li>Business simulations</li>
+                    <li>Case studies</li>
+                    <li>Internship opportunities</li>
+                </ul>
+            </div>
+            <div class="program-card">
+                <div class="program-number">03</div>
+                <h3>Arts Stream</h3>
+                <p>Explore humanities with history, geography, literature, and social sciences.</p>
+                <ul>
+                    <li>Critical thinking</li>
+                    <li>MUN programs</li>
+                    <li>Cultural activities</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-images">
+            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=400&h=500&fit=crop" alt="Seemax International School Students Learning" class="about-img-large">
+            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=200&h=250&fit=crop" alt="Interactive Learning Session" class="about-img-small">
+        </div>
+        <div class="about-content">
+            <div class="section-label">📖 ABOUT US</div>
+            <h2>Seemax International School <span>Inspires Excellence.</span></h2>
+            <p>Seemax International School, located in Gr. Noida, has been a beacon of educational excellence for over 25 years. With our motto "Vision Upto Max Limit," we are committed to nurturing young minds and shaping future leaders through comprehensive education.</p>
+            <p>We believe in holistic development combining academics, sports, arts, and character building to create well-rounded individuals.</p>
+
+            <div class="about-stats">
+                <div class="stat-box">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-content">
+                        <h4>25+ Years</h4>
+                        <p>Experience & Excellence</p>
+                    </div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">👨‍🎓</div>
+                    <div class="stat-content">
+                        <h4>5,000+</h4>
+                        <p>Alumni Worldwide</p>
+                    </div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">🌟</div>
+                    <div class="stat-content">
+                        <h4>98%</h4>
+                        <p>Success Rate</p>
+                    </div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-content">
+                        <h4>Top 10</h4>
+                        <p>Regional Ranking</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn-primary" style="margin-top: 20px;">Learn More ➜</button>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section class="teachers" id="teachers">
+        <div class="section-label">👨‍🏫 OUR TEACHERS</div>
+        <h2 class="section-title">Meet With Our <span>Teachers</span></h2>
+        <p class="section-desc">Learn from experienced educators who are passionate about inspiring and mentoring the next generation of leaders.</p>
+
+        <div class="teachers-grid">
+            <div class="teacher-card">
+                <div class="teacher-image">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=350&h=350&fit=crop" alt="Teacher - Angela Vigil">
+                    <div class="teacher-social">
+                        <a href="#" class="social-icon" style="background: var(--secondary);">f</a>
+                        <a href="#" class="social-icon" style="background: #25D366;">📱</a>
+                        <a href="#" class="social-icon" style="background: #0A66C2;">in</a>
+                        <a href="#" class="social-icon" style="background: var(--secondary);">🔗</a>
+                    </div>
+                </div>
+                <div class="teacher-info">
+                    <h3>Angela T. Vigil</h3>
+                    <p>ASSOCIATE PROFESSOR</p>
+                </div>
+            </div>
+
+            <div class="teacher-card">
+                <div class="teacher-image">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=350&h=350&fit=crop" alt="Teacher - Frank Mitchell">
+                    <div class="teacher-social">
+                        <a href="#" class="social-icon" style="background: var(--secondary);">f</a>
+                        <a href="#" class="social-icon" style="background: #25D366;">📱</a>
+                        <a href="#" class="social-icon" style="background: #0A66C2;">in</a>
+                        <a href="#" class="social-icon" style="background: var(--secondary);">🔗</a>
+                    </div>
+                </div>
+                <div class="teacher-info">
+                    <h3>Frank A. Mitchell</h3>
+                    <p>ASSOCIATE PROFESSOR</p>
+                </div>
+            </div>
+
+            <div class="teacher-card">
+                <div class="teacher-image">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=350&h=350&fit=crop" alt="Teacher - Susan Lunsford">
+                    <div class="teacher-social">
+                        <a href="#" class="social-icon" style="background: var(--secondary);">f</a>
+                        <a href="#" class="social-icon" style="background: #25D366;">📱</a>
+                        <a href="#" class="social-icon" style="background: #0A66C2;">in</a>
+                        <a href="#" class="social-icon" style="background: var(--secondary);">🔗</a>
+                    </div>
+                </div>
+                <div class="teacher-info">
+                    <h3>Susan D. Lunsford</h3>
+                    <p>CEO & FOUNDER</p>
+                </div>
+            </div>
+
+            <div class="teacher-card">
+                <div class="teacher-image">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=350&h=350&fit=crop" alt="Teacher - Dennis Pruitt">
+                    <div class="teacher-social">
+                        <a href="#" class="social-icon" style="background: var(--secondary);">f</a>
+                        <a href="#" class="social-icon" style="background: #25D366;">📱</a>
+                        <a href="#" class="social-icon" style="background: #0A66C2;">in</a>
+                        <a href="#" class="social-icon" style="background: var(--secondary);">🔗</a>
+                    </div>
+                </div>
+                <div class="teacher-info">
+                    <h3>Dennis A. Pruitt</h3>
+                    <p>ASSOCIATE PROFESSOR</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-label">⭐ TESTIMONIALS</div>
+        <h2 class="section-title">What Our <span>Students Say's</span></h2>
+        <p class="section-desc">Experience the voices of our students and see how Seemax International School has transformed their educational journey.</p>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating-number">99</span>
+                </div>
+                <p class="testimonial-text">"Seemax International School transformed my academic journey. The teachers are incredibly supportive and the facilities are world-class!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar" style="background: linear-gradient(135deg, #FF8C00 0%, #f39c12 100%);">AS</div>
+                    <div class="author-info">
+                        <h4>Aarav Sharma</h4>
+                        <p>Student</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating-number">99</span>
+                </div>
+                <p class="testimonial-text">"The sports program here is exceptional. I've achieved my athletic goals while maintaining excellent academic performance."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar" style="background: linear-gradient(135deg, #1a5d3e 0%, #2a7a55 100%);">PP</div>
+                    <div class="author-info">
+                        <h4>Priya Patel</h4>
+                        <p>Student</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating-number">99</span>
+                </div>
+                <p class="testimonial-text">"The overall development here goes beyond textbooks. Highly recommend Seemax International School to every student seeking quality education."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar" style="background: linear-gradient(135deg, #FF8C00 0%, #f39c12 100%);">RV</div>
+                    <div class="author-info">
+                        <h4>Rohan Verma</h4>
+                        <p>Student</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating-number">99</span>
+                </div>
+                <p class="testimonial-text">"Exceptional faculty, modern infrastructure, and a supportive environment. I've grown both academically and personally here at Seemax."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar" style="background: linear-gradient(135deg, #1a5d3e 0%, #2a7a55 100%);">NK</div>
+                    <div class="author-info">
+                        <h4>Nisha Kumar</h4>
+                        <p>Student</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <h2>Ready to Start Your Journey?</h2>
+        <p>Join thousands of successful students at Elite Academy and unlock your true potential.</p>
+        <button class="btn-primary" style="background: white; color: var(--primary);">📝 Enroll Now</button>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div style="font-size: 1.3rem; font-weight: 800; margin-bottom: 15px; color: white;">
+                    Seemax <span style="color: var(--secondary);">International</span>
+                </div>
+                <p>We are committed to providing quality education and developing future leaders through innovative teaching methods and modern facilities.</p>
+                <div style="display: flex; gap: 12px; margin-top: 15px;">
+                    <a href="#" style="width: 35px; height: 35px; background: var(--secondary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none;">f</a>
+                    <a href="#" style="width: 35px; height: 35px; background: var(--secondary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none;">📷</a>
+                    <a href="#" style="width: 35px; height: 35px; background: var(--secondary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none;">🐦</a>
+                    <a href="#" style="width: 35px; height: 35px; background: var(--secondary); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none;">in</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="C:\Users\dpand\Desktop\projects_folder\sc_web_1\about.html">▶ About Us</a></li>
+                    <li><a href="#">▶ FAQ's</a></li>
+                    <li><a href="#">▶ Testimonials</a></li>
+                    <li><a href="#">▶ Terms Of Service</a></li>
+                    <li><a href="#">▶ Privacy policy</a></li>
+                    <li><a href="#">▶ Update News</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Our Campus</h4>
+                <ul>
+                    <li><a href="#">▶ Campus Safety</a></li>
+                    <li><a href="#">▶ Student Activities</a></li>
+                    <li><a href="#">▶ Academic Department</a></li>
+                    <li><a href="#">▶ Planning & Administration</a></li>
+                    <li><a href="#">▶ Office Of The Chancellor</a></li>
+                    <li><a href="#">▶ Facility Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <p>Subscribe Our Newsletter To Get Latest Update And News</p>
+                <div style="display: flex; gap: 10px; margin-top: 15px;">
+                    <input type="email" placeholder="Your Email" style="flex: 1; padding: 12px 15px; border: none; border-radius: 8px; font-size: 0.9rem;">
+                    <button style="background: var(--secondary); color: white; padding: 12px 20px; border: none; border-radius: 8px; font-weight: 700; cursor: pointer; transition: all 0.3s ease;">SUBSCRIBE NOW</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Seemax International School, Gr. Noida. All rights reserved. | <a href="#" style="color: #ccc;">Privacy Policy</a> | <a href="#" style="color: #ccc;">Terms of Service</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>

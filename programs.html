@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Seemax International School Programs - Science, Commerce, and Arts streams with advanced curriculum and experienced faculty.">
+    <title>Programs | Seemax International School</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary: #1a5d3e;
+            --secondary: #f39c12;
+            --dark: #1a1a1a;
+            --light: #f5f7fa;
+        }
+
+        body {
+            background: #fff;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .apply-btn {
+            background: linear-gradient(135deg, var(--secondary) 0%, #e67e22 100%);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 30px;
+            border: none;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .apply-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(243, 156, 18, 0.5);
+        }
+
+        /* Page Container */
+        .page-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 50px;
+        }
+
+        .page-title {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: var(--dark);
+            text-align: center;
+        }
+
+        .page-title span {
+            color: var(--secondary);
+        }
+
+        .programs-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .program-card {
+            background: linear-gradient(135deg, var(--primary) 0%, #2a7a55 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .program-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .program-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .program-card p {
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+
+        .program-card ul {
+            list-style: none;
+        }
+
+        .program-card li {
+            padding: 8px 0;
+        }
+
+        .program-card li:before {
+            content: "✓ ";
+            color: var(--secondary);
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #0f3d4d 0%, #1a5d6e 100%);
+            color: white;
+            padding: 40px 50px 20px;
+            text-align: center;
+        }
+
+        footer p {
+            color: #aaa;
+            margin-bottom: 10px;
+        }
+
+        footer a {
+            color: var(--secondary);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .programs-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .page-container {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Seemax<span>International</span></div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button class="apply-btn">✨ APPLY NOW</button>
+    </nav>
+
+    <div class="page-container">
+        <h1 class="page-title">Our <span>Academic Programs</span></h1>
+        
+        <div class="programs-grid">
+            <div class="program-card">
+                <h3>🔬 Science Stream</h3>
+                <p>Advanced study in Physics, Chemistry, and Biology with comprehensive laboratory experience.</p>
+                <ul>
+                    <li>Board-certified curriculum</li>
+                    <li>Research projects</li>
+                    <li>College prep coaching</li>
+                    <li>Laboratory practicals</li>
+                    <li>Science clubs & competitions</li>
+                </ul>
+            </div>
+
+            <div class="program-card">
+                <h3>💼 Commerce Stream</h3>
+                <p>Comprehensive business education with focus on economics, accounting, and management.</p>
+                <ul>
+                    <li>Business simulations</li>
+                    <li>Case studies analysis</li>
+                    <li>Internship opportunities</li>
+                    <li>Accounting workshop</li>
+                    <li>Market research projects</li>
+                </ul>
+            </div>
+
+            <div class="program-card">
+                <h3>📚 Arts Stream</h3>
+                <p>Explore humanities with History, Geography, Literature, and Social Sciences.</p>
+                <ul>
+                    <li>Critical thinking skills</li>
+                    <li>MUN programs</li>
+                    <li>Cultural activities</li>
+                    <li>Historical research</li>
+                    <li>Debate competitions</li>
+                </ul>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+            <h2 style="color: var(--primary); margin-bottom: 20px;">Ready to choose your path?</h2>
+            <button class="apply-btn">Enroll Now →</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Seemax International School, Gr. Noida. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a> | <a href="#">Contact Us</a></p>
+    </footer>
+
+</body>
+</html>
